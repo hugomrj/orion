@@ -4,6 +4,7 @@ from starlette.staticfiles import StaticFiles
 from starlette.middleware.base import BaseHTTPMiddleware
 from app.router import routes
 from app.config import BASE_DIR
+import os
 
 # 1. Definimos el Middleware como una clase
 class ProxyHTTPSFix(BaseHTTPMiddleware):
@@ -22,4 +23,16 @@ app = Starlette(debug=True, routes=routes)
 app.add_middleware(ProxyHTTPSFix)
 
 # 4. Montamos los estáticos
-app.mount("/static", StaticFiles(directory=str(BASE_DIR / "web/static")), name="static")
+# app.mount("/static", StaticFiles(directory=str(BASE_DIR / "web/static")), name="static")
+
+
+app = Starlette(debug=True, routes=routes)
+
+for r in app.routes:
+    print(r)
+
+from app.routes import master
+
+print("master.routes =", master.routes)
+
+app = Starlette(debug=True, routes=routes)

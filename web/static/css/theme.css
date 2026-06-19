@@ -1,0 +1,84 @@
+
+
+/* static/css/theme.css */
+
+/* =================================================================
+   1. COLORES DE MARCA (Primario) - TEMA VERDE ESMERALDA
+   ================================================================= */
+   :root {
+    --primary: #059669;          /* Esmeralda principal */
+    --primary-light: #ecfdf5;    /* Esmeralda muy claro (fondos suaves) */
+    --primary-lighter: #d1fae5;  /* Esmeralda claro (bordes suaves) */
+    --primary-dark: #047857;     /* Esmeralda oscuro (hover, activo) */
+    --primary-darker: #065f46;   /* Esmeralda muy oscuro */
+    --primary-accent: #34d399;   /* Esmeralda brillante (iconos) */
+    --primary-brand-500: #10b981;/* Esmeralda medio (barras de progreso) */
+    --primary-shadow: rgba(5, 150, 105, 0.2); /* Sombra esmeralda */
+}
+
+/* =================================================================
+   2. COLORES DE MARCA (Secundario) - TEMA NARANJA/ÁMBAR
+   ================================================================= */
+:root {
+    --secondary: #d97706;            /* Naranja principal */
+    --secondary-light: #fffbeb;      /* Naranja muy claro (fondos suaves) */
+    --secondary-lighter: #fef3c7;    /* Naranja claro (bordes suaves) */
+    --secondary-dark: #b45309;       /* Naranja oscuro (hover, activo) */
+    --secondary-darker: #92400e;     /* Naranja muy oscuro */
+    --secondary-accent: #fbbf24;     /* Naranja brillante (iconos) */
+    --secondary-shadow: rgba(217, 119, 6, 0.2); /* Sombra naranja */
+}
+
+/* =================================================================
+   3. SISTEMA DE COLORES Y SOMBRAS (No es necesario modificar)
+   ================================================================= */
+:root {
+    /* Base / Neutrales */
+    --bg-main: #f1f5f9;
+    --bg-soft: #f8fafc;
+    --bg-card: #ffffff;
+    --bg-input: #f9fafb;
+
+    --border-light: #f1f5f9;
+    --border-default: #e2e8f0;
+    --border-input: #cbd5e1;
+
+    --text-main: #1e293b;
+    --text-soft: #334155;
+    --text-muted: #64748b;
+    --text-faded: #94a3b8;
+    --text-light: #cbd5e1;
+    --text-white: #ffffff;
+
+    --sidebar-bg: #1e293b;
+    --sidebar-border: #334155;
+    --sidebar-hover: #334155;
+
+    /* Estados / Acentos (Ámbar) - Mapeado al secundario */
+    --amber: var(--secondary);
+    --amber-dark: var(--secondary-dark);
+    --amber-light: var(--secondary-lighter);
+    --amber-darker: var(--secondary-darker);
+
+    /* Estados / Peligro (Rojo) */
+    --red: #ef4444;
+    --red-dark: #dc2626;
+    --red-darker: #b91c1c;
+    --red-light: #fee2e2;
+
+    /* Estados / Éxito (Verde) */
+    --green: #22c55e;
+    --green-dark: #16a34a;
+    --green-darker: #15803d;
+    --green-darkest: #166534;
+    --green-light: #dcfce7;
+
+    /* Sombras y Overlays */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    --shadow-top: 0 -4px 6px -1px rgba(0, 0, 0, 0.05);
+    --overlay-bg: rgba(0, 0, 0, 0.4);
+}
+
